@@ -1,0 +1,50 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug current card checks",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "card_check",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Debug application",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "inventory",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--data",
+        "data/inventory.json"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Debug all tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "unittest",
+      "args": [
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Debug GUI preview (Cards 19\u201332)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "preview",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal"
+    }
+  ]
+}
